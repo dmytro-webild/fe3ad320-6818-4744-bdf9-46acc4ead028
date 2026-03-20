@@ -179,7 +179,7 @@ export default function CombosPage() {
               name: "Rubber Coated Hex Dumbbells 20kg",
               price: "₹1,499",
               variant: "Premium Grade",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/single-premium-20kg-rubber-coated-hex-du-1773990081984-74e6a1f9.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/single-premium-20kg-rubber-coated-hex-du-1773990081984-74e6a1f9.png?_wi=3",
               imageAlt: "20kg Hex Dumbbells",
             },
             {
@@ -187,7 +187,7 @@ export default function CombosPage() {
               name: "Cast Iron Plates 25kg",
               price: "₹999 Per Plate",
               variant: "Price Per KG: ₹39.96",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/premium-cast-iron-25kg-weight-plate-disp-1773990082431-da552b04.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/premium-cast-iron-25kg-weight-plate-disp-1773990082431-da552b04.png?_wi=4",
               imageAlt: "Cast Iron Weight Plates",
             },
             {
@@ -195,7 +195,7 @@ export default function CombosPage() {
               name: "Olympic Rod 7ft",
               price: "₹2,999",
               variant: "20kg Capacity",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/premium-7ft-olympic-barbell-rod-displaye-1773990084883-9c7b0f1d.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/premium-7ft-olympic-barbell-rod-displaye-1773990084883-9c7b0f1d.png?_wi=3",
               imageAlt: "Olympic Barbell Rod",
             },
           ]}
