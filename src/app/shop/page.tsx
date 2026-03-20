@@ -85,7 +85,7 @@ export default function ShopPage() {
           tag="Complete Shop"
           tagIcon={Award}
           tagAnimation="slide-up"
-          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/professional-gym-equipment-display-featu-1773990081224-2d54c960.png"
+          imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/professional-gym-equipment-display-featu-1773990081224-2d54c960.png?_wi=2"
           imageAlt="Premium Gym Equipment Collection"
           mediaAnimation="blur-reveal"
           metricsAnimation="slide-up"
@@ -114,7 +114,7 @@ export default function ShopPage() {
               name: "Rubber Coated Hex Dumbbells 5kg",
               price: "₹499",
               variant: "Premium Grade",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/set-of-colorful-rubber-coated-hexagonal--1773990081737-286f8db1.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/set-of-colorful-rubber-coated-hexagonal--1773990081737-286f8db1.png?_wi=2",
               imageAlt: "5kg Hex Dumbbells",
             },
             {
@@ -122,7 +122,7 @@ export default function ShopPage() {
               name: "Rubber Coated Hex Dumbbells 10kg",
               price: "₹899",
               variant: "Premium Grade",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/set-of-colorful-rubber-coated-hexagonal--1773990081737-286f8db1.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/set-of-colorful-rubber-coated-hexagonal--1773990081737-286f8db1.png?_wi=3",
               imageAlt: "10kg Hex Dumbbells",
             },
             {
@@ -130,7 +130,7 @@ export default function ShopPage() {
               name: "Rubber Coated Hex Dumbbells 20kg",
               price: "₹1,499",
               variant: "Premium Grade",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/single-premium-20kg-rubber-coated-hex-du-1773990081984-74e6a1f9.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/single-premium-20kg-rubber-coated-hex-du-1773990081984-74e6a1f9.png?_wi=2",
               imageAlt: "20kg Hex Dumbbells",
             },
             {
@@ -138,7 +138,7 @@ export default function ShopPage() {
               name: "Cast Iron Weight Plate 1kg",
               price: "₹399",
               variant: "Per Plate",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/stack-of-cast-iron-weight-plates-in-vari-1773990082669-27b8ea16.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/stack-of-cast-iron-weight-plates-in-vari-1773990082669-27b8ea16.png?_wi=2",
               imageAlt: "1kg Weight Plate",
             },
             {
@@ -146,7 +146,7 @@ export default function ShopPage() {
               name: "Cast Iron Weight Plate 5kg",
               price: "₹599",
               variant: "Per Plate",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/premium-cast-iron-25kg-weight-plate-disp-1773990082431-da552b04.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/premium-cast-iron-25kg-weight-plate-disp-1773990082431-da552b04.png?_wi=2",
               imageAlt: "5kg Weight Plate",
             },
             {
@@ -154,7 +154,7 @@ export default function ShopPage() {
               name: "Cast Iron Weight Plate 25kg",
               price: "₹999",
               variant: "Per Plate",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/premium-cast-iron-25kg-weight-plate-disp-1773990082431-da552b04.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/premium-cast-iron-25kg-weight-plate-disp-1773990082431-da552b04.png?_wi=3",
               imageAlt: "25kg Weight Plate",
             },
             {
@@ -162,7 +162,7 @@ export default function ShopPage() {
               name: "Olympic Rod 6ft",
               price: "₹1,999",
               variant: "20kg Capacity",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/olympic-barbells-and-rods-in-6ft-and-7ft-1773990083690-260612b1.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/olympic-barbells-and-rods-in-6ft-and-7ft-1773990083690-260612b1.png?_wi=2",
               imageAlt: "6ft Olympic Rod",
             },
             {
@@ -170,7 +170,7 @@ export default function ShopPage() {
               name: "Olympic Rod 7ft",
               price: "₹2,999",
               variant: "20kg Capacity",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/premium-7ft-olympic-barbell-rod-displaye-1773990084883-9c7b0f1d.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/premium-7ft-olympic-barbell-rod-displaye-1773990084883-9c7b0f1d.png?_wi=2",
               imageAlt: "7ft Olympic Rod",
             },
             {
@@ -178,7 +178,7 @@ export default function ShopPage() {
               name: "Cast Iron Kettlebell 8kg",
               price: "₹799",
               variant: "Professional Quality",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/collection-of-cast-iron-kettlebells-in-v-1773990081964-97ab9aec.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/collection-of-cast-iron-kettlebells-in-v-1773990081964-97ab9aec.png?_wi=2",
               imageAlt: "8kg Kettlebell",
             },
             {
@@ -186,7 +186,7 @@ export default function ShopPage() {
               name: "Cast Iron Kettlebell 16kg",
               price: "₹1,299",
               variant: "Professional Quality",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/single-premium-16kg-cast-iron-kettlebell-1773990081880-d9e25b03.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/single-premium-16kg-cast-iron-kettlebell-1773990081880-d9e25b03.png?_wi=2",
               imageAlt: "16kg Kettlebell",
             },
             {
@@ -194,7 +194,7 @@ export default function ShopPage() {
               name: "Cast Iron Kettlebell 32kg",
               price: "₹2,499",
               variant: "Professional Quality",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/collection-of-cast-iron-kettlebells-in-v-1773990081964-97ab9aec.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/collection-of-cast-iron-kettlebells-in-v-1773990081964-97ab9aec.png?_wi=3",
               imageAlt: "32kg Kettlebell",
             },
             {
@@ -202,7 +202,7 @@ export default function ShopPage() {
               name: "Heavy Duty Flat Bench",
               price: "₹3,999",
               variant: "Max Load: 300kg",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/premium-heavy-duty-flat-weight-bench-in--1773990081800-923fa885.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/premium-heavy-duty-flat-weight-bench-in--1773990081800-923fa885.png?_wi=2",
               imageAlt: "Flat Bench",
             },
             {
@@ -210,7 +210,7 @@ export default function ShopPage() {
               name: "FID Weight Bench",
               price: "₹5,999",
               variant: "Incline / Decline / Flat",
-              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/premium-fid-flat-incline-decline-adjusta-1773990082477-2855fdb5.png",
+              imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3BCPHBidiTnQGaPoA4iSaoFMwUh/premium-fid-flat-incline-decline-adjusta-1773990082477-2855fdb5.png?_wi=2",
               imageAlt: "FID Bench",
             },
           ]}
